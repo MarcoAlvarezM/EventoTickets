@@ -17,7 +17,7 @@ Guía completa: [`docs/00_GUIA_INTEGRACION_GENERAL.md`](docs/00_GUIA_INTEGRACION
 
 | Módulo | Responsable | Historias de usuario |
 |---|---|---|
-| M1 · Usuarios, autenticación, categorías y locaciones | Marco Cervantes | HU-01, HU-02, HU-03, HU-07, HU-08 |
+| M1 · Usuarios, autenticación, categorías y locaciones | Marco Alvarez | HU-01, HU-02, HU-03, HU-07, HU-08 |
 | M2 · Eventos, cartelera, tipos de entrada, disponibilidad **y base de datos general** | Donnkan Cervantes Peraza | HU-04, HU-05, HU-06, HU-09, HU-10, HU-11 |
 | M3 · Pedidos, historial, cancelación y vencimiento | Jonathan Umaña | HU-12, HU-13, HU-14 |
 | M4 · Pagos, auditoría, entradas QR y control de acceso | Brodie Hernandez | HU-15, HU-16, HU-17, HU-18, HU-19 |
